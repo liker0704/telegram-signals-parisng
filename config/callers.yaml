@@ -9,13 +9,17 @@ fallback:
 
 # Known callers
 callers:
-  1018248833:  # @Mark_Tivan
-    name: "Mark Tivan"
+  8207282611:  # @agmi_Mark
+    name: "Trader Mark"
     pattern: hashtag
 
-  1155161257:  # @Daniil_Nikolaev
-    name: "Daniil Nikolaev"
+  7347495671:  # @agmi_Daniil
+    name: "Trader Daniil"
     pattern: hashtag
+
+  8264092934:  # @agmi_Vladimir
+    name: "Trader Vladimir"
+    pattern: underscore
 
   468446980:  # @nikita_grin_bendi
     name: "Nikita Grin (Bendi)"
